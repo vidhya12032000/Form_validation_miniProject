@@ -1,0 +1,79 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(./stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg);
+background-size: cover;
+
+}
+.container{
+    margin-top:70px;
+   
+
+}
+h1{
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 10px;
+    /* color:rgb(255, 255, 255); */
+}
+
+#form-validate{
+    background-color: white;
+
+    border:1px solid  rgb(202,198,198);
+    padding: 20px;
+    width:30vw;
+    min-width: 300px;
+    height:70vh;
+    box-shadow: 2px 2px 5px rgb(194, 121, 133);
+    margin: auto;
+    border-radius: 10px;
+    display: grid;
+  
+
+}
+
+
+#form-validate .form-group{
+    display: flex;
+    flex-direction: column;
+
+}
+
+#form-validate .form-group label{
+    font-size: 20px;
+     color: rgb(44, 28, 192);
+     margin-bottom: 5px;
+}
+
+#form-validate .form-group input{
+    height:30px;
+    border-radius: 5px;
+    font-size: 15px;
+    padding: 5px;
+    border: none;
+    outline: none;
+    border-bottom: 1px solid grey;
+}
+#form-validate .form-group span{
+    color:red;
+    padding: 3px;
+    margin-top: 5px;
+}
+#form-validate button{
+    height:40px;
+    background-color: rgb(12, 117, 216);
+    border-radius: 10px;
+    color:white;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 5px 5px 10px grey;
+}
+#form-validate button:hover{
+    background-color: green;
+}
